@@ -114,28 +114,28 @@
 
 ## เอกสารการสอนและใบงานรายสัปดาห์
 
-ไฟล์ทั้งหมดอยู่ในโฟลเดอร์ [`weeks/`](weeks) แยกตามสัปดาห์ ใบบันทึกผลปฏิบัติเป็นไฟล์ Word ให้ดาวน์โหลดไปบันทึกผลการทดลองตามใบงานของสัปดาห์นั้น
+ไฟล์ทั้งหมดอยู่ในโฟลเดอร์ [`weeks/`](weeks) แยกตามสัปดาห์ ใบบันทึกผลปฏิบัติเป็นไฟล์ Word ให้ดาวน์โหลดไปบันทึกผลการทดลองตามใบงานของสัปดาห์นั้น โค้ดใบงานเป็นไฟล์ zip รวมซอร์สโค้ดและไฟล์อินพุตตั้งต้นที่ใบงานใช้ ดาวน์โหลดแล้วแตกไฟล์บน Ubuntu ด้วยคำสั่ง `unzip`
 
-| สัปดาห์ | หัวข้อ | เอกสารประกอบการสอน | อธิบายใบงาน | บันทึกผลใบงาน |
-|:---:|---|:---:|:---:|:---:|
-| 1 | 1.1 บทนำสู่ระบบปฏิบัติการ | [Lec⁠-⁠01](weeks/week-01/ENGCE125_W01_lecture.pdf) | [ใบ⁠งาน⁠-⁠1](weeks/week-01/ENGCE125_Lab01.pdf) | [Lab⁠-⁠1](weeks/week-01/ENGCE125_Lab01_record.docx) |
-| 2 | 1.2 โครงสร้างระบบปฏิบัติการ | [Lec⁠-⁠02](weeks/week-02/ENGCE125_W02_lecture.pdf) | [ใบ⁠งาน⁠-⁠2](weeks/week-02/ENGCE125_Lab02.pdf) | [Lab⁠-⁠2](weeks/week-02/ENGCE125_Lab02_record.docx) |
-| 3 | 2.1 โพรเซส | [Lec⁠-⁠03](weeks/week-03/ENGCE125_W03_lecture.pdf) | [ใบ⁠งาน⁠-⁠3](weeks/week-03/ENGCE125_Lab03.pdf) | [Lab⁠-⁠3](weeks/week-03/ENGCE125_Lab03_record.docx) |
-| 4 | 2.2 การสื่อสารระหว่างโพรเซส | [Lec⁠-⁠04](weeks/week-04/ENGCE125_W04_lecture.pdf) | [ใบ⁠งาน⁠-⁠4](weeks/week-04/ENGCE125_Lab04.pdf) | [Lab⁠-⁠4](weeks/week-04/ENGCE125_Lab04_record.docx) |
-| 5 | 2.3 เทรดและการทำงานพร้อมกัน | [Lec⁠-⁠05](weeks/week-05/ENGCE125_W05_lecture.pdf) | [ใบ⁠งาน⁠-⁠5](weeks/week-05/ENGCE125_Lab05.pdf) | [Lab⁠-⁠5](weeks/week-05/ENGCE125_Lab05_record.docx) |
-| 6 | 3.1 ขั้นตอนวิธีการจัดตารางหน่วยประมวลผล | [Lec⁠-⁠06](weeks/week-06/ENGCE125_W06_lecture.pdf) | [ใบ⁠งาน⁠-⁠6](weeks/week-06/ENGCE125_Lab06.pdf) | [Lab⁠-⁠6](weeks/week-06/ENGCE125_Lab06_record.docx) |
-| 7 | 3.2 การจัดตารางขั้นสูงและการประเมินผลขั้นตอนวิธี | [Lec⁠-⁠07](weeks/week-07/ENGCE125_W07_lecture.pdf) | [ใบ⁠งาน⁠-⁠7](weeks/week-07/ENGCE125_Lab07.pdf) | [Lab⁠-⁠7](weeks/week-07/ENGCE125_Lab07_record.docx) |
-| 8 | 4.1 เครื่องมือการประสานจังหวะ | [Lec⁠-⁠08](weeks/week-08/ENGCE125_W08_lecture.pdf) | [ใบ⁠งาน⁠-⁠8](weeks/week-08/ENGCE125_Lab08.pdf) | [Lab⁠-⁠8](weeks/week-08/ENGCE125_Lab08_record.docx) |
-| 9 | **สอบกลางภาค** | [Lec⁠-⁠09](weeks/week-09/ENGCE125_W09_lecture.pdf) | — | — |
-| 10 | 4.2 ปัญหาคลาสสิกของการประสานจังหวะ | [Lec⁠-⁠10](weeks/week-10/ENGCE125_W10_lecture.pdf) | [ใบ⁠งาน⁠-⁠9](weeks/week-10/ENGCE125_Lab09.pdf) | [Lab⁠-⁠9](weeks/week-10/ENGCE125_Lab09_record.docx) |
-| 11 | 4.3 ปัญหาการติดตาย | [Lec⁠-⁠11](weeks/week-11/ENGCE125_W11_lecture.pdf) | [ใบ⁠งาน⁠-⁠10](weeks/week-11/ENGCE125_Lab10.pdf) | [Lab⁠-⁠10](weeks/week-11/ENGCE125_Lab10_record.docx) |
-| 12 | 5.1 หน่วยความจำหลัก การแบ่งเป็นส่วนและการแบ่งเป็นหน้า | [Lec⁠-⁠12](weeks/week-12/ENGCE125_W12_lecture.pdf) | [ใบ⁠งาน⁠-⁠11](weeks/week-12/ENGCE125_Lab11.pdf) | [Lab⁠-⁠11](weeks/week-12/ENGCE125_Lab11_record.docx) |
-| 13 | 5.2 หน่วยความจำเสมือน | [Lec⁠-⁠13](weeks/week-13/ENGCE125_W13_lecture.pdf) | [ใบ⁠งาน⁠-⁠12](weeks/week-13/ENGCE125_Lab12.pdf) | [Lab⁠-⁠12](weeks/week-13/ENGCE125_Lab12_record.docx) |
-| 14 | 6.1 หน่วยเก็บข้อมูลสำรองและระบบรับ-ส่งข้อมูล | [Lec⁠-⁠14](weeks/week-14/ENGCE125_W14_lecture.pdf) | [ใบ⁠งาน⁠-⁠13](weeks/week-14/ENGCE125_Lab13.pdf) | [Lab⁠-⁠13](weeks/week-14/ENGCE125_Lab13_record.docx) |
-| 15 | 7.1 การป้องกันและความมั่นคงปลอดภัยของระบบ | [Lec⁠-⁠15](weeks/week-15/ENGCE125_W15_lecture.pdf) | [ใบ⁠งาน⁠-⁠14](weeks/week-15/ENGCE125_Lab14.pdf) | [Lab⁠-⁠14](weeks/week-15/ENGCE125_Lab14_record.docx) |
-| 16 | 8.1 กรณีศึกษา Linux, Windows และเครื่องเสมือน | [Lec⁠-⁠16](weeks/week-16/ENGCE125_W16_lecture.pdf) | [ใบ⁠งาน⁠-⁠15](weeks/week-16/ENGCE125_Lab15.pdf) | [Lab⁠-⁠15](weeks/week-16/ENGCE125_Lab15_record.docx) |
-| 17 | **ทบทวนบทเรียน** | [Lec⁠-⁠17](weeks/week-17/ENGCE125_W17_lecture.pdf) | — | — |
-| 18 | **สอบปลายภาค** | [Lec⁠-⁠18](weeks/week-18/ENGCE125_W18_lecture.pdf) | — | — |
+| สัปดาห์ | หัวข้อ | เอกสารประกอบการสอน | อธิบายใบงาน | โค้ดใบงาน | บันทึกผลใบงาน |
+|:---:|---|:---:|:---:|:---:|:---:|
+| 1 | 1.1 บทนำสู่ระบบปฏิบัติการ | [Lec⁠-⁠01](weeks/week-01/ENGCE125_W01_lecture.pdf) | [ใบ⁠งาน⁠-⁠1](weeks/week-01/ENGCE125_Lab01.pdf) | [Code⁠-⁠1](weeks/week-01/ENGCE125_Lab01_code.zip) | [Lab⁠-⁠1](weeks/week-01/ENGCE125_Lab01_record.docx) |
+| 2 | 1.2 โครงสร้างระบบปฏิบัติการ | [Lec⁠-⁠02](weeks/week-02/ENGCE125_W02_lecture.pdf) | [ใบ⁠งาน⁠-⁠2](weeks/week-02/ENGCE125_Lab02.pdf) | [Code⁠-⁠2](weeks/week-02/ENGCE125_Lab02_code.zip) | [Lab⁠-⁠2](weeks/week-02/ENGCE125_Lab02_record.docx) |
+| 3 | 2.1 โพรเซส | [Lec⁠-⁠03](weeks/week-03/ENGCE125_W03_lecture.pdf) | [ใบ⁠งาน⁠-⁠3](weeks/week-03/ENGCE125_Lab03.pdf) | [Code⁠-⁠3](weeks/week-03/ENGCE125_Lab03_code.zip) | [Lab⁠-⁠3](weeks/week-03/ENGCE125_Lab03_record.docx) |
+| 4 | 2.2 การสื่อสารระหว่างโพรเซส | [Lec⁠-⁠04](weeks/week-04/ENGCE125_W04_lecture.pdf) | [ใบ⁠งาน⁠-⁠4](weeks/week-04/ENGCE125_Lab04.pdf) | [Code⁠-⁠4](weeks/week-04/ENGCE125_Lab04_code.zip) | [Lab⁠-⁠4](weeks/week-04/ENGCE125_Lab04_record.docx) |
+| 5 | 2.3 เทรดและการทำงานพร้อมกัน | [Lec⁠-⁠05](weeks/week-05/ENGCE125_W05_lecture.pdf) | [ใบ⁠งาน⁠-⁠5](weeks/week-05/ENGCE125_Lab05.pdf) | [Code⁠-⁠5](weeks/week-05/ENGCE125_Lab05_code.zip) | [Lab⁠-⁠5](weeks/week-05/ENGCE125_Lab05_record.docx) |
+| 6 | 3.1 ขั้นตอนวิธีการจัดตารางหน่วยประมวลผล | [Lec⁠-⁠06](weeks/week-06/ENGCE125_W06_lecture.pdf) | [ใบ⁠งาน⁠-⁠6](weeks/week-06/ENGCE125_Lab06.pdf) | [Code⁠-⁠6](weeks/week-06/ENGCE125_Lab06_code.zip) | [Lab⁠-⁠6](weeks/week-06/ENGCE125_Lab06_record.docx) |
+| 7 | 3.2 การจัดตารางขั้นสูงและการประเมินผลขั้นตอนวิธี | [Lec⁠-⁠07](weeks/week-07/ENGCE125_W07_lecture.pdf) | [ใบ⁠งาน⁠-⁠7](weeks/week-07/ENGCE125_Lab07.pdf) | [Code⁠-⁠7](weeks/week-07/ENGCE125_Lab07_code.zip) | [Lab⁠-⁠7](weeks/week-07/ENGCE125_Lab07_record.docx) |
+| 8 | 4.1 เครื่องมือการประสานจังหวะ | [Lec⁠-⁠08](weeks/week-08/ENGCE125_W08_lecture.pdf) | [ใบ⁠งาน⁠-⁠8](weeks/week-08/ENGCE125_Lab08.pdf) | [Code⁠-⁠8](weeks/week-08/ENGCE125_Lab08_code.zip) | [Lab⁠-⁠8](weeks/week-08/ENGCE125_Lab08_record.docx) |
+| 9 | **สอบกลางภาค** | [Lec⁠-⁠09](weeks/week-09/ENGCE125_W09_lecture.pdf) | — | — | — |
+| 10 | 4.2 ปัญหาคลาสสิกของการประสานจังหวะ | [Lec⁠-⁠10](weeks/week-10/ENGCE125_W10_lecture.pdf) | [ใบ⁠งาน⁠-⁠9](weeks/week-10/ENGCE125_Lab09.pdf) | [Code⁠-⁠9](weeks/week-10/ENGCE125_Lab09_code.zip) | [Lab⁠-⁠9](weeks/week-10/ENGCE125_Lab09_record.docx) |
+| 11 | 4.3 ปัญหาการติดตาย | [Lec⁠-⁠11](weeks/week-11/ENGCE125_W11_lecture.pdf) | [ใบ⁠งาน⁠-⁠10](weeks/week-11/ENGCE125_Lab10.pdf) | [Code⁠-⁠10](weeks/week-11/ENGCE125_Lab10_code.zip) | [Lab⁠-⁠10](weeks/week-11/ENGCE125_Lab10_record.docx) |
+| 12 | 5.1 หน่วยความจำหลัก การแบ่งเป็นส่วนและการแบ่งเป็นหน้า | [Lec⁠-⁠12](weeks/week-12/ENGCE125_W12_lecture.pdf) | [ใบ⁠งาน⁠-⁠11](weeks/week-12/ENGCE125_Lab11.pdf) | [Code⁠-⁠11](weeks/week-12/ENGCE125_Lab11_code.zip) | [Lab⁠-⁠11](weeks/week-12/ENGCE125_Lab11_record.docx) |
+| 13 | 5.2 หน่วยความจำเสมือน | [Lec⁠-⁠13](weeks/week-13/ENGCE125_W13_lecture.pdf) | [ใบ⁠งาน⁠-⁠12](weeks/week-13/ENGCE125_Lab12.pdf) | [Code⁠-⁠12](weeks/week-13/ENGCE125_Lab12_code.zip) | [Lab⁠-⁠12](weeks/week-13/ENGCE125_Lab12_record.docx) |
+| 14 | 6.1 หน่วยเก็บข้อมูลสำรองและระบบรับ-ส่งข้อมูล | [Lec⁠-⁠14](weeks/week-14/ENGCE125_W14_lecture.pdf) | [ใบ⁠งาน⁠-⁠13](weeks/week-14/ENGCE125_Lab13.pdf) | [Code⁠-⁠13](weeks/week-14/ENGCE125_Lab13_code.zip) | [Lab⁠-⁠13](weeks/week-14/ENGCE125_Lab13_record.docx) |
+| 15 | 7.1 การป้องกันและความมั่นคงปลอดภัยของระบบ | [Lec⁠-⁠15](weeks/week-15/ENGCE125_W15_lecture.pdf) | [ใบ⁠งาน⁠-⁠14](weeks/week-15/ENGCE125_Lab14.pdf) | [Code⁠-⁠14](weeks/week-15/ENGCE125_Lab14_code.zip) | [Lab⁠-⁠14](weeks/week-15/ENGCE125_Lab14_record.docx) |
+| 16 | 8.1 กรณีศึกษา Linux, Windows และเครื่องเสมือน | [Lec⁠-⁠16](weeks/week-16/ENGCE125_W16_lecture.pdf) | [ใบ⁠งาน⁠-⁠15](weeks/week-16/ENGCE125_Lab15.pdf) | [Code⁠-⁠15](weeks/week-16/ENGCE125_Lab15_code.zip) | [Lab⁠-⁠15](weeks/week-16/ENGCE125_Lab15_record.docx) |
+| 17 | **ทบทวนบทเรียน** | [Lec⁠-⁠17](weeks/week-17/ENGCE125_W17_lecture.pdf) | — | — | — |
+| 18 | **สอบปลายภาค** | [Lec⁠-⁠18](weeks/week-18/ENGCE125_W18_lecture.pdf) | — | — | — |
 
 ## ตำราและเอกสารอ้างอิง
 
